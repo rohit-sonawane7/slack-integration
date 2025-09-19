@@ -1,0 +1,26 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Launch Program",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "env": {
+                "PORT": "4000",
+                "PACKAGE_JSON_PATH": "./package.json",
+                "SCAN_STATE_PATH": "./scan-state.json",
+                "POLL_INTERVAL_MS": "30000",
+                "SLACK_BOT_TOKEN": "YOUR_SLACK_BOT_TOKEN",
+                "SLACK_USER_ID": "U12345678",
+                "OSV_API_BASE": "https://api.osv.dev/v1"
+            },
+            "program": "/home/rohitsonawane/SELF/TASK/CODE_STRUCTURE/integration-task/src/server.ts"
+        }
+    ]
+}

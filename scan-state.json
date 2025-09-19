@@ -1,0 +1,85 @@
+{
+  "packages": {
+    "@slack/web-api": {
+      "name": "@slack/web-api",
+      "version": "7.4.0",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "axios": {
+      "name": "axios",
+      "version": "1.0.0",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "cors": {
+      "name": "cors",
+      "version": "2.8.5",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "dotenv": {
+      "name": "dotenv",
+      "version": "16.4.5",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "express": {
+      "name": "express",
+      "version": "4.19.2",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "zod": {
+      "name": "zod",
+      "version": "3.23.8",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "@types/cors": {
+      "name": "@types/cors",
+      "version": "2.8.17",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "@types/express": {
+      "name": "@types/express",
+      "version": "4.17.21",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "@types/jest": {
+      "name": "@types/jest",
+      "version": "29.5.12",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "@types/node": {
+      "name": "@types/node",
+      "version": "20.11.30",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "@types/supertest": {
+      "name": "@types/supertest",
+      "version": "^6.0.3",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "eslint": {
+      "name": "eslint",
+      "version": "9.6.0",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "supertest": {
+      "name": "supertest",
+      "version": "6.3.4",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "ts-jest": {
+      "name": "ts-jest",
+      "version": "29.1.1",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "ts-node-dev": {
+      "name": "ts-node-dev",
+      "version": "2.0.0",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    },
+    "typescript": {
+      "name": "typescript",
+      "version": "5.4.5",
+      "lastScannedAt": "2025-08-26T09:52:39.995Z"
+    }
+  },
+  "lastPollAt": "2025-08-26T09:54:53.603Z"
+}
